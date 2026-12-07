@@ -2,31 +2,24 @@
 
 Замените `[[...]]` своими ссылками. Снимки загрузите в `screenshots/`.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Репозиторий: https://github.com/Osc332/projectmanagement
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ]]
+Проект: https://b24-cy52z0.bitrix24.ru/workgroups/?c_element=left_menu&c_section=all_groups
 
-Источник требований: [[ССЫЛКА_НА_ЗАДАЧУ_ТЕМЫ_3]]
+Источник требований: https://b24-cy52z0.bitrix24.ru/company/personal/user/1/tasks/task/view/5/
 
-Общая задача: [[ССЫЛКА_НА_ОБЩУЮ_ЗАДАЧУ]]
+Общая задача: https://b24-cy52z0.bitrix24.ru/company/personal/user/1/tasks/task/view/7/
 
-А1: [[ССЫЛКА_НА_А1]]
+А1: https://b24-cy52z0.bitrix24.ru/company/personal/user/1/tasks/task/view/9/
 
-А2: [[ССЫЛКА_НА_А2]]
+А2: https://b24-cy52z0.bitrix24.ru/company/personal/user/1/tasks/task/view/11/
 
-Б: [[ССЫЛКА_НА_Б]]
+Б: https://b24-cy52z0.bitrix24.ru/company/personal/user/1/tasks/task/view/13/
 
-В: [[ССЫЛКА_НА_В]]
+В: https://b24-cy52z0.bitrix24.ru/company/personal/user/1/tasks/task/view/15/
 
-Г: [[ССЫЛКА_НА_Г]]
+Г: https://b24-cy52z0.bitrix24.ru/company/personal/user/1/tasks/task/view/17/
 
 ## Скриншоты
 
-- [Общая задача и подзадачи](screenshots/01-parent.png)
-- [А1: создание резерва](screenshots/02-create-reservation.png)
-- [А2: срок, отмена и оплата](screenshots/03-reservation-state.png)
-- [Б: интерфейс покупателя](screenshots/04-customer-message.png)
-- [В: данные и пункты подготовки](screenshots/05-test-data.png)
-- [Г: сквозная проверка](screenshots/06-integration-check.png)
-- [Порядок работ в чате](screenshots/07-work-order.png)
-- [Задачи проекта и статусы](screenshots/08-project-plan.png)
+- Лежат в папке screenshots
